@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+torchvision
+timm
+pillow
+numpy
+httpx
+python-multipart
